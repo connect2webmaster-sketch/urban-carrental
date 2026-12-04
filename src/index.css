@@ -1,0 +1,75 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-montserrat: "Montserrat Alternates", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montserrat Alternates", sans-serif;
+  color: #172033;
+}
+
+/* Typography System */
+
+.label {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.body-text {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.card-heading {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+/* Responsive Typography */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 34px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  .body-text {
+    font-size: 17px;
+  }
+
+  .card-heading {
+    font-size: 18px;
+  }
+
+  .card-text {
+    font-size: 15px;
+  }
+}
