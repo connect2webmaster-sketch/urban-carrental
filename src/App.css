@@ -1638,3 +1638,1205 @@ body {
     font-size: 11px;
   }
 }
+
+/* =========================
+   LEFT RIGHT RENTAL BENEFITS
+========================= */
+
+.rental-benefits {
+  width: 88%;
+  max-width: 1200px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.4fr;
+  gap: 25px;
+  align-items: stretch;
+}
+
+/* Left Contact Panel */
+
+.rental-contact-panel {
+  background: #071d3b;
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.contact-label {
+  color: #ffad42;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 22px;
+}
+
+.contact-icon {
+  width: 55px;
+  height: 55px;
+  background: rgba(245, 138, 0, 0.18);
+  color: #ffad42;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.rental-contact-panel h3 {
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.rental-contact-panel p {
+  color: #c5cfdd;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.rental-contact-panel h2 {
+  color: #ffad42;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  background: #f58a00;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.contact-btn:hover {
+  background: #df7900;
+}
+
+/* Right Benefits Panel */
+
+.rental-benefits-panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rental-benefit-card {
+  background: #ffffff;
+  border: 1px solid #e7eaf0;
+  border-radius: 14px;
+  padding: 23px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.rental-benefit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 24px rgba(7, 29, 59, 0.08);
+}
+
+.rental-benefit-card .benefit-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #fff1df;
+  color: #f58a00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+}
+
+.rental-benefit-card h3 {
+  color: #071d3b;
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.rental-benefit-card p {
+  color: #747b87;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .rental-benefits {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 15px;
+  }
+
+  .rental-contact-panel {
+    padding: 22px;
+  }
+
+  .rental-contact-panel h2 {
+    font-size: 21px;
+  }
+
+  .rental-benefit-card {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 650px) {
+  .rental-benefits {
+    width: 92%;
+    grid-template-columns: 1fr;
+    margin: 25px auto;
+  }
+
+  .rental-contact-panel {
+    padding: 25px;
+  }
+
+  .rental-benefits-panel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .rental-benefit-card {
+    padding: 15px;
+  }
+
+  .rental-benefit-card h3 {
+    font-size: 16px;
+  }
+
+  .rental-benefit-card p {
+    font-size: 13px;
+  }
+}
+
+/* ABOUT HERO SECTION */
+
+.about-hero {
+  width: 100%;
+  min-height: 420px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 60px 8%;
+}
+
+.about-hero-content {
+  max-width: 550px;
+  color: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+
+.about-hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.about-hero-content p {
+  font-size: 21px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.about-hero-line {
+  width: 65px;
+  height: 4px;
+  background: #ff8a00;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: 320px;
+    padding: 45px 6%;
+    background-position: center;
+  }
+
+  .about-hero-content h1 {
+    font-size: 36px;
+  }
+
+  .about-hero-content p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero {
+    min-height: 260px;
+    padding: 35px 5%;
+  }
+
+  .about-hero-content h1 {
+    font-size: 30px;
+  }
+
+  .about-hero-content p {
+    font-size: 16px;
+  }
+}
+
+/* ABOUT STORY SECTION */
+
+.about-story {
+  width: 92%;
+  max-width: 1200px;
+  margin: 55px auto;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.about-story-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.story-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.story-label span {
+  color: #f58a00;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.story-label-line {
+  width: 85px;
+  height: 2px;
+  background: #d5d5d5;
+}
+
+.about-story-content h2 {
+  color: #071d3b;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+.about-story-content p {
+  color: #26344c;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.story-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #f58a00;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 3px;
+  transition: background 0.3s ease;
+}
+
+.story-btn:hover {
+  background: #df7900;
+}
+
+.story-btn span {
+  font-size: 19px;
+}
+
+.about-story-image {
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.about-story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+  .about-story {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .about-story-content h2 {
+    font-size: 27px;
+  }
+
+  .about-story-content p {
+    font-size: 14px;
+  }
+
+  .about-story-image {
+    height: 280px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+  .about-story {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin: 35px auto;
+  }
+
+  .about-story-content h2 {
+    font-size: 26px;
+  }
+
+  .about-story-content p {
+    font-size: 15px;
+  }
+
+  .about-story-image {
+    height: 250px;
+  }
+}
+
+/* ABOUT BENEFITS SECTION */
+
+.about-benefits {
+  width: 94%;
+  max-width: 1200px;
+  margin: 55px auto;
+}
+
+.benefits-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.benefits-heading h2 {
+  color: #071d3b;
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.benefits-heading span {
+  width: 85px;
+  height: 2px;
+  background: #f58a00;
+}
+
+.about-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.about-benefit-card {
+  background: #edf3ff;
+  border-radius: 16px;
+  padding: 22px 15px;
+  min-height: 185px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(7, 29, 59, 0.08);
+}
+
+.about-benefit-icon {
+  font-size: 38px;
+  margin-bottom: 12px;
+  color: #0b3d91;
+}
+
+.about-benefit-card h3 {
+  color: #071d3b;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.about-benefit-card p {
+  color: #26344c;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  max-width: 190px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+  .about-benefits-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .benefits-heading h2 {
+    font-size: 25px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .about-benefits {
+    width: 90%;
+    margin: 35px auto;
+  }
+
+  .about-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .benefits-heading {
+    gap: 8px;
+  }
+
+  .benefits-heading h2 {
+    font-size: 20px;
+    white-space: normal;
+  }
+
+  .benefits-heading span {
+    width: 25px;
+    flex-shrink: 0;
+  }
+
+  .about-benefit-card {
+    min-height: 175px;
+    padding: 18px 10px;
+  }
+
+  .about-benefit-card h3 {
+    font-size: 15px;
+  }
+
+  .about-benefit-card p {
+    font-size: 13px;
+  }
+}
+
+/* ABOUT MISSION SECTION */
+
+.about-mission-section {
+  width: 94%;
+  max-width: 1200px;
+  margin: 40px auto 55px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* STATISTICS BANNER */
+
+.about-stats {
+  min-height: 120px;
+  background: linear-gradient(120deg, #071d3b, #123c75, #071d3b);
+  border-radius: 15px;
+  padding: 20px 30px;
+  color: #ffffff;
+  display: grid;
+  grid-template-columns: 1.3fr repeat(3, 1fr);
+  align-items: center;
+}
+
+.stats-title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  padding-right: 20px;
+}
+
+.stat-item {
+  min-height: 75px;
+  border-left: 2px solid rgba(255, 255, 255, 0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.stat-icon {
+  font-size: 25px;
+  margin-bottom: 3px;
+}
+
+.stat-item h2 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 2px;
+}
+
+.stat-item p {
+  font-size: 13px;
+  color: #e4eaf4;
+}
+
+/* MISSION AND VISION */
+
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.mission-card {
+  background: #edf3ff;
+  border-radius: 15px;
+  padding: 18px 24px;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.mission-icon {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  border: 2px solid #d5e3fa;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  color: #071d3b;
+}
+
+.mission-card h3 {
+  color: #071d3b;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.mission-card p {
+  color: #26344c;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* CALL TO ACTION BANNER */
+
+.about-cta {
+  min-height: 100px;
+  padding: 18px 25px;
+  border-radius: 15px;
+  background: linear-gradient(110deg, #071d3b, #174477, #071d3b);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.cta-icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  border: 2px solid #f58a00;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.cta-content {
+  flex: 1;
+}
+
+.cta-content h2 {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.cta-content p {
+  color: #e4eaf4;
+  font-size: 14px;
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+  background: #f58a00;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #df7900;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 850px) {
+  .about-stats {
+    padding: 18px;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 18px;
+  }
+
+  .stats-title {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 0;
+  }
+
+  .stat-item:first-of-type {
+    border-left: none;
+  }
+
+  .mission-card {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .mission-card h3 {
+    font-size: 18px;
+  }
+
+  .about-cta {
+    flex-wrap: wrap;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .about-mission-section {
+    width: 90%;
+    margin: 30px auto;
+    gap: 14px;
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .stats-title {
+    margin-bottom: 8px;
+  }
+
+  .stat-item {
+    border-left: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+    padding-top: 15px;
+  }
+
+  .mission-vision {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-card {
+    padding: 18px;
+  }
+
+  .about-cta {
+    flex-direction: column;
+    text-align: center;
+    padding: 25px 18px;
+  }
+
+  .cta-content h2 {
+    font-size: 21px;
+  }
+
+  .cta-btn {
+    width: 100%;
+  }
+}
+
+/* ==============================
+   CARS PAGE HERO SECTION
+============================== */
+
+.cars-hero {
+  width: 100%;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 80px 8%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  isolation: isolate;
+}
+
+.cars-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 20, 45, 0.88) 0%,
+    rgba(5, 20, 45, 0.58) 50%,
+    rgba(5, 20, 45, 0.12) 100%
+  );
+  z-index: -1;
+}
+
+.cars-hero-content {
+  max-width: 650px;
+  color: #FFFFFF;
+}
+
+.cars-hero-label {
+  display: inline-block;
+  color: #FF8A00;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.cars-hero-content h1 {
+  color: #FFFFFF;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+  font-weight: 800;
+  margin: 0 0 20px;
+}
+
+.cars-hero-content p {
+  color: #FFFFFF;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 520px;
+  margin: 0;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  .cars-hero {
+    min-height: 350px;
+    padding: 60px 6%;
+  }
+
+  .cars-hero-content h1 {
+    font-size: 36px;
+  }
+
+  .cars-hero-content p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cars-hero {
+    min-height: 320px;
+    padding: 45px 5%;
+  }
+
+  .cars-hero-content h1 {
+    font-size: 30px;
+  }
+}
+
+/* =================================
+   CARS CATEGORIES + QUOTE SECTION
+================================= */
+
+.cars-category-section {
+  width: 100%;
+  padding: 55px 4%;
+  background: #f8faff;
+  box-sizing: border-box;
+}
+
+.cars-category-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 25px;
+  align-items: start;
+}
+
+/* Categories Heading */
+
+.categories-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.section-label {
+  display: inline-block;
+  color: #102b55;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 38px;
+}
+
+.section-label::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 30px;
+  height: 4px;
+  background: #ff8a00;
+  transform: translateY(-50%);
+}
+
+.categories-heading h2 {
+  color: #102b55;
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 800;
+  margin: 0;
+}
+
+.categories-heading > p {
+  color: #526078;
+  font-size: 12px;
+  line-height: 1.6;
+  max-width: 230px;
+  margin: 0;
+}
+
+/* Category Cards */
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.category-card {
+  min-width: 0;
+  min-height: 155px;
+  padding: 12px 10px;
+  background: #ffffff;
+  border: 1px solid #e9edf4;
+  border-radius: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(16, 43, 85, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-sizing: border-box;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 9px 22px rgba(16, 43, 85, 0.12);
+}
+
+.category-card img {
+  width: 100%;
+  height: 95px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 7px;
+}
+
+.category-card h3 {
+  color: #17243b;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Rental Quote Card */
+
+.rental-quote-card {
+  background: #082750;
+  padding: 22px 17px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(8, 39, 80, 0.18);
+  position: relative;
+  overflow: hidden;
+}
+
+.rental-quote-card::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  right: -45px;
+  top: -45px;
+  background: #ff8a00;
+  border-radius: 50%;
+  opacity: 0.95;
+}
+
+.quote-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.quote-car-icon {
+  font-size: 30px;
+}
+
+.quote-heading h2 {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0 0 5px;
+}
+
+.quote-heading p {
+  color: #dce6f5;
+  font-size: 12px;
+  margin: 0;
+}
+
+.quote-form {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.quote-form input,
+.quote-form select {
+  width: 100%;
+  min-width: 0;
+  height: 39px;
+  padding: 0 11px;
+  border: 1px solid #e3e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #17243b;
+  font-family: inherit;
+  font-size: 12px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.quote-form input:focus,
+.quote-form select:focus {
+  border-color: #ff8a00;
+  box-shadow: 0 0 0 2px rgba(255, 138, 0, 0.15);
+}
+
+.quote-form input::placeholder {
+  color: #43516a;
+}
+
+.quote-form button {
+  width: 100%;
+  min-height: 43px;
+  margin-top: 3px;
+  border: none;
+  border-radius: 9px;
+  background: #ff8a00;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.quote-form button:hover {
+  background: #e87900;
+}
+
+.quote-form button span {
+  margin-left: 5px;
+  font-size: 19px;
+}
+
+
+/* ==============================
+   CARS STATISTICS BANNER
+   Background Image: cars.trust.png
+============================== */
+
+.cars-stats-banner {
+  width: 100%;
+  min-height: 205px;
+  margin-top: 30px;
+  padding: 30px 20px;
+
+  background-image:
+    linear-gradient(
+      rgba(225, 239, 255, 0.82),
+      rgba(225, 239, 255, 0.82)
+    ),
+    url("./assets/cars.trust.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 15px;
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.cars-stats-banner .stats-item {
+  min-width: 0;
+  min-height: 115px;
+  padding: 15px 10px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  border-right: 2px solid rgba(16, 43, 85, 0.22);
+}
+
+.cars-stats-banner .stats-item:last-child {
+  border-right: none;
+}
+
+.cars-stats-banner .stats-item span {
+  display: block;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.cars-stats-banner .stats-item h3 {
+  color: #102b55;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0 0 7px;
+}
+
+.cars-stats-banner .stats-item p {
+  color: #263b5c;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 900px) {
+  .cars-stats-banner {
+    min-height: 180px;
+    padding: 20px 12px;
+  }
+
+  .cars-stats-banner .stats-item h3 {
+    font-size: 17px;
+  }
+
+  .cars-stats-banner .stats-item p {
+    font-size: 13px;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .cars-stats-banner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 0;
+    padding: 20px 10px;
+    background-position: center;
+  }
+
+  .cars-stats-banner .stats-item {
+    min-height: 110px;
+    padding: 12px 6px;
+  }
+
+  .cars-stats-banner .stats-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .cars-stats-banner .stats-item h3 {
+    font-size: 16px;
+  }
+
+  .cars-stats-banner .stats-item p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .cars-stats-banner .stats-item span {
+    font-size: 23px;
+  }
+
+  .cars-stats-banner .stats-item h3 {
+    font-size: 14px;
+  }
+
+  .cars-stats-banner .stats-item p {
+    font-size: 11px;
+  }
+}
+

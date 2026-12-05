@@ -28,10 +28,10 @@ function Header() {
           {/* Menu */}
           <nav className="nav-links">
             <a className="active" href="/">Home</a>
-            <a href="#cars">Cars</a>
-            <a href="#about">About</a>
-            <a href="#reviews">Reviews</a>
-            <a href="#faq">FAQ</a>
+            <a href="cars">Cars</a>
+            <a href="about">About</a>
+            <a href="reviews">Reviews</a>
+            <a href="faq">FAQ</a>
           </nav>
 
           {/* Booking Button */}
