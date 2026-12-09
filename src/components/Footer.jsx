@@ -46,9 +46,9 @@ function Footer() {
           <nav className="footer-nav">
             <a href="/">Home</a>
             <span>|</span>
-            <a href="#cars">Cars</a>
+            <a href="cars">Cars</a>
             <span>|</span>
-            <a href="#about">About</a>
+            <a href="about">About</a>
             <span>|</span>
             <a href="#faq">FAQ</a>
           </nav>

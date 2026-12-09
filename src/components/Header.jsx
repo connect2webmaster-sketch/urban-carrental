@@ -31,7 +31,7 @@ function Header() {
             <a href="cars">Cars</a>
             <a href="about">About</a>
             <a href="reviews">Reviews</a>
-            <a href="faq">FAQ</a>
+            <a href="#faq">FAQ</a>
           </nav>
 
           {/* Booking Button */}
