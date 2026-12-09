@@ -4,7 +4,6 @@ import electricImage from '../assets/Electric.png'
 import luxuryImage from '../assets/luxury.png'
 import sedanImage from '../assets/sedan.png'
 import suvImage from '../assets/suv.png'
-import carsTrustImage from '../assets/cars.trust.png'
 
 const categories = [
   { name: 'Economy Cars', image: economyImage },
@@ -17,166 +16,86 @@ const categories = [
 function CarsCategoriesQuote() {
   return (
     <section className="cars-category-section">
+      {/* Support and Statistics */}
+      <div className="cars-support-stats">
 
-      <div className="cars-category-layout">
+        <div className="rental-support-card">
+          <span className="support-label">24/7 RENTAL SUPPORT</span>
 
-        {/* Car Categories */}
-        <div className="categories-area">
+          <div className="support-icon">☎</div>
 
-          <div className="categories-heading">
-            <div>
-              <span className="section-label">Car Categories</span>
-              <h2>Find Your Perfect Ride</h2>
-            </div>
+          <h2>Speak to a Rental Expert Now</h2>
 
-            <p>
-              From economy to luxury, we have the right car
-              for every journey.
-            </p>
+          <p>Need help finding your perfect rental car?</p>
+
+          <a href="tel:18669823446" className="support-phone">
+            1-866-982-3446
+          </a>
+
+          <a href="tel:18669823446" className="support-call-button">
+            Call Now <span>→</span>
+          </a>
+        </div>
+
+        <div className="cars-stats-grid">
+
+          <div className="stats-item">
+            <span>🚘</span>
+            <h3>5000+</h3>
+            <p>Cars Available</p>
           </div>
 
-          <div className="categories-grid">
-            {categories.map((car) => (
-              <div className="category-card" key={car.name}>
-                <img src={car.image} alt={car.name} />
-                <h3>{car.name}</h3>
-              </div>
-            ))}
+          <div className="stats-item">
+            <span>◇</span>
+            <h3>Multiple</h3>
+            <p>Rental Brands</p>
+          </div>
+
+          <div className="stats-item">
+            <span>◎</span>
+            <h3>USA & CAN</h3>
+            <p>Wide Coverage</p>
+          </div>
+
+          <div className="stats-item">
+            <span>🎧</span>
+            <h3>Dedicated</h3>
+            <p>Booking Assistance</p>
           </div>
 
         </div>
 
-        {/* Rental Quote Form */}
-        <div className="rental-quote-card">
+      </div>
+      {/* Car Categories */}
+      <div className="categories-area">
 
-          <div className="quote-heading">
-            <span className="quote-car-icon">🚘</span>
-
-            <div>
-              <h2>Get a Rental Quote</h2>
-              <p>Fill in the details below</p>
-            </div>
+        <div className="categories-heading">
+          <div>
+            <span className="section-label">Car Categories</span>
+            <h2>Find Your Perfect Ride</h2>
           </div>
 
-          <form
-            className="quote-form"
-            onSubmit={(event) => event.preventDefault()}
-          >
+          <p>
+            From economy to luxury, we have the right car
+            for every journey.
+          </p>
+        </div>
 
-            <input
-              type="text"
-              placeholder="📍 Pickup Location"
-              required
-            />
-
-            <input
-              type="text"
-              placeholder="📍 Drop-off Location"
-              required
-            />
-
-            <input
-              type="date"
-              aria-label="Pickup Date"
-              required
-            />
-
-            <input
-              type="date"
-              aria-label="Drop-off Date"
-              required
-            />
-
-            <select defaultValue="" required>
-              <option value="" disabled>🚘 Car Type</option>
-              <option>Economy</option>
-              <option>Sedan</option>
-              <option>SUV</option>
-              <option>Luxury</option>
-              <option>Electric</option>
-            </select>
-
-            <select defaultValue="" required>
-              <option value="" disabled>👤 Travellers</option>
-              <option>1 Traveller</option>
-              <option>2 Travellers</option>
-              <option>3 Travellers</option>
-              <option>4 Travellers</option>
-              <option>5+ Travellers</option>
-            </select>
-
-            <input
-              type="text"
-              placeholder="👤 Your Name"
-              required
-            />
-
-            <input
-              type="email"
-              placeholder="✉ Email Address"
-              required
-            />
-
-            <input
-              type="tel"
-              placeholder="☎ Phone Number"
-              required
-            />
-
-            <button type="submit">
-              Get a Quote <span>→</span>
-            </button>
-
-          </form>
-
+        <div className="categories-grid">
+          {categories.map((car) => (
+            <div className="category-card" key={car.name}>
+              <img src={car.image} alt={car.name} />
+              <h3>{car.name}</h3>
+            </div>
+          ))}
         </div>
 
       </div>
 
       
-<div
-  className="cars-stats-banner"
-  style={{
-    backgroundImage: `
-      linear-gradient(
-        90deg,
-        rgba(234, 243, 255, 0.08) 0%,
-        rgba(234, 243, 255, 0.72) 38%,
-        rgba(234, 243, 255, 0.92) 100%
-      ),
-      url(${carsTrustImage})
-    `,
-  }}
->
-
-  <div className="stats-item">
-    <span>🚘</span>
-    <h3>10,000+</h3>
-    <p>Cars Available</p>
-  </div>
-
-  <div className="stats-item">
-    <span>🛡</span>
-    <h3>Top Rental</h3>
-    <p>Brands</p>
-  </div>
-
-  <div className="stats-item">
-    <span>📍</span>
-    <h3>Wide Coverage</h3>
-    <p>Across USA</p>
-  </div>
-
-  <div className="stats-item">
-    <span>🎧</span>
-    <h3>24/7 Booking</h3>
-    <p>Assistance</p>
-  </div>
-
-</div>
-
 
     </section>
+    
   )
 }
 

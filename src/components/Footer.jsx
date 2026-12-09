@@ -134,7 +134,7 @@ function Footer() {
   </p>
 
   <div className="footer-legal">
-    <a href="/privacy-policy">Privacy Policy</a>
+    <a href="/privacy">Privacy Policy</a>
     <span>|</span>
     <a href="/terms">Terms & Conditions</a>
   </div>

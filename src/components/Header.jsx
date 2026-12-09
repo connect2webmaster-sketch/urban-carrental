@@ -35,8 +35,8 @@ function Header() {
           </nav>
 
           {/* Booking Button */}
-          <a href="#booking" className="header-book-btn">
-            Book a Car <span>→</span>
+          <a href="contact" className="header-book-btn">
+            Contact Us <span>→</span>
           </a>
 
         </div>

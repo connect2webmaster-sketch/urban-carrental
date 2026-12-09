@@ -3,6 +3,8 @@ import Header from '../components/Header'
 import Footer from '../components/Footer'
 import CarsHero from '../components/CarsHero'
 import CarsCategoriesQuote from '../components/CarsCategoriesQuote'
+import WhyChooseUs from '../components/WhyChooseUs'
+import BookingFaqNewsletter from '../components/BookingFaqNewsletter'
 
 function Cars() {
   return (
@@ -10,9 +12,11 @@ function Cars() {
       <Header />
 
       <main>
-        <CarsHero />
-        <CarsCategoriesQuote />
-      </main>
+  <CarsHero />
+  <CarsCategoriesQuote />
+  <WhyChooseUs />
+  <BookingFaqNewsletter />
+</main>
 
       <Footer />
     </div>
