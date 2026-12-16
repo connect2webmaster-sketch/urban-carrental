@@ -20,7 +20,6 @@ function Footer() {
             <a href="/">Home</a>
             <a href="/about">About Us</a>
             <a href="/cars">Our Fleet</a>
-            
             <a href="/why-choose-us">Why Choose Us</a>
             <a href="/#contact">Contact Us</a>
           </nav>
@@ -75,28 +74,39 @@ function Footer() {
           </svg>
         </div>
 
-        
-{/* Footer Bottom */}
-<div className="footer-bottom">
+        {/* Footer Bottom */}
+        <div className="footer-bottom">
 
-  <p>
-    © {new Date().getFullYear()} Urban Car Rental.
-    All Rights Reserved.
-  </p>
+          <p>
+            © {new Date().getFullYear()} Urban Car Rental.
+            All Rights Reserved.
+          </p>
 
-  <p className="footer-credit">
-    Digital Presence by -{' '}
-    <strong>ClickIconic Web Consultant</strong>
-  </p>
+          <p className="footer-credit">
+            Digital Presence by -{' '}
+            <strong>ClickIconic Web Consultant</strong>
+          </p>
 
-  <div className="footer-legal-links">
-    <a href="/privacy">Privacy Policy</a>
-    <span>|</span>
-    <a href="/terms">Terms & Conditions</a>
-  </div>
+          {/* Legal Links */}
+          <div className="footer-legal-links">
 
-</div>
+            <a href="/privacy">Privacy Policy</a>
+            <span>|</span>
 
+            <a href="/terms">Terms & Conditions</a>
+            <span>|</span>
+
+            <a href="/refund-policy">Refund Policy</a>
+            <span>|</span>
+
+            <a href="/booking-process">Booking Process</a>
+            <span>|</span>
+
+            <a href="/disclaimer">Disclaimer</a>
+
+          </div>
+
+        </div>
 
       </div>
 
