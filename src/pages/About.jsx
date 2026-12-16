@@ -2,9 +2,7 @@
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import AboutHero from '../components/AboutHero'
-import AboutStory from '../components/AboutStory'
-import AboutBenefits from '../components/AboutBenefits'
-import AboutMission from '../components/AboutMission'
+import AboutWhoWeAre from '../components/AboutWhoWeAre'
 
 function About() {
   return (
@@ -13,9 +11,7 @@ function About() {
 
       <main>
         <AboutHero />
-<AboutStory />
-<AboutBenefits />
-<AboutMission />
+         <AboutWhoWeAre />
       </main>
 
       <Footer />
