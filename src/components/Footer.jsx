@@ -83,9 +83,15 @@ function Footer() {
           </p>
 
           <p className="footer-credit">
-            Digital Presence by -{' '}
-            <strong>ClickIconic Web Consultant</strong>
-          </p>
+  Digital Presence by -{' '}
+  <a
+    href="https://clickiconic.com"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <strong>ClickIconic Web Consultant</strong>
+  </a>
+</p>
 
           {/* Legal Links */}
           <div className="footer-legal-links">
