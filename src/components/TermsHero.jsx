@@ -1,25 +1,46 @@
-import termsHeroImage from '../assets/cars-hero.png'
+
+import termsBg from '../assets/terms-hero-bg.png'
 
 function TermsHero() {
   return (
     <section
-      className="terms-hero"
-      style={{
-        backgroundImage: `linear-gradient(90deg, rgba(4, 25, 55, 0.90), rgba(4, 25, 55, 0.20)), url(${termsHeroImage})`,
-      }}
+      className="terms-hero-section"
+      style={{ backgroundImage: `url(${termsBg})` }}
     >
+      <div className="terms-hero-overlay"></div>
+
       <div className="terms-hero-content">
 
+        <div className="terms-hero-label">
+          <span>TERMS & CONDITIONS</span>
+          <i></i>
+        </div>
+
         <h1>
-          Terms & <span>Conditions</span>
+          Terms &
+          <br />
+          <span>Conditions</span>
         </h1>
 
         <p>
           Please read these terms and conditions carefully
-          before using our services.
+          <br className="terms-desktop-break" />
+          before using our car rental services.
         </p>
 
-        <div className="terms-hero-line"></div>
+        <a
+          href="tel:+18668823446"
+          className="terms-hero-btn"
+        >
+          <span className="terms-hero-phone">☎</span>
+
+          <span className="terms-hero-btn-text">
+            <strong>BOOK YOUR CAR</strong>
+            <small>Call Now: +1 (866) 882-3446</small>
+          </span>
+
+          <span className="terms-hero-arrow">➜</span>
+        </a>
 
       </div>
     </section>

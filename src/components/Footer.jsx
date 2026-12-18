@@ -21,19 +21,11 @@ function Footer() {
 
           {/* Navigation */}
           <nav className="footer-links">
-
             <Link to="/">Home</Link>
-
             <Link to="/about">About Us</Link>
-
             <Link to="/our-fleet">Our Fleet</Link>
-
-            <Link to="/services">Services</Link>
-
             <Link to="/why-choose">Why Choose Us</Link>
-
             <Link to="/contact-us">Contact Us</Link>
-
           </nav>
 
           {/* Social Icons */}
@@ -56,9 +48,7 @@ function Footer() {
                   height="18"
                   rx="5"
                 />
-
                 <circle cx="12" cy="12" r="4" />
-
                 <circle
                   cx="17.5"
                   cy="6.5"
@@ -86,7 +76,6 @@ function Footer() {
                   height="14"
                   rx="4"
                 />
-
                 <path
                   d="m10 9 5 3-5 3z"
                   fill="currentColor"
@@ -101,13 +90,11 @@ function Footer() {
 
         {/* Golden Wave Separator */}
         <div className="footer-wave">
-
           <svg
             viewBox="0 0 1440 130"
             preserveAspectRatio="none"
             xmlns="http://www.w3.org/2000/svg"
           >
-
             <path
               d="
                 M0 105
@@ -119,9 +106,7 @@ function Footer() {
               stroke="#E9B83F"
               strokeWidth="4"
             />
-
           </svg>
-
         </div>
 
         {/* Footer Bottom */}
@@ -135,19 +120,14 @@ function Footer() {
 
           {/* Website Credit */}
           <p className="footer-credit">
-
             Digital Presence by -{' '}
-
             <a
               href="https://clickiconic.com"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <strong>
-                ClickIconic Web Consultant
-              </strong>
+              <strong>ClickIconic Web Consultant</strong>
             </a>
-
           </p>
 
           {/* Legal Links */}

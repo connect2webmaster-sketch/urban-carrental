@@ -356,6 +356,135 @@ p {
   }
 }
 
+
+/* MOBILE HEADER AND MENU */
+
+.menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  background: #EFB83F;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.menu-toggle span {
+  width: 23px;
+  height: 2px;
+  background: #001326;
+  border-radius: 3px;
+  transition: 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    position: relative !important;
+    top: auto;
+    left: auto;
+    width: 100%;
+    z-index: 1000;
+  }
+
+  .header-container.navbar-content {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    min-height: 85px;
+    padding: 10px 18px;
+    gap: 10px;
+  }
+
+  .brand-logo {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    order: 1;
+  }
+
+  .brand-logo img {
+    width: 125px;
+    height: auto;
+  }
+
+  .menu-toggle {
+    display: flex !important;
+    order: 2;
+    margin-left: auto;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1003;
+  }
+
+  .header-book-btn {
+    display: none !important;
+  }
+
+  .nav-links {
+    display: none !important;
+    position: static !important;
+    order: 3;
+    width: 100%;
+    padding: 10px 20px;
+    background: #001326 !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    z-index: 1002;
+    box-shadow: none;
+  }
+
+  .nav-links.menu-open {
+    display: flex !important;
+  }
+
+  .nav-links a,
+  .nav-links a:visited {
+    display: block;
+    width: 100%;
+    padding: 13px 8px !important;
+    color: #FFFFFF !important;
+    background: transparent !important;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none !important;
+    border: none !important;
+    border-bottom: 1px solid rgba(255,255,255,0.15) !important;
+  }
+
+  .nav-links a.active {
+    color: #EFB83F !important;
+  }
+
+  .nav-links a::before,
+  .nav-links a::after {
+    display: none !important;
+    content: none !important;
+  }
+
+  .nav-links a:last-child {
+    border-bottom: none !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-logo img {
+    max-width: 110px;
+  }
+
+  .menu-toggle {
+    width: 38px;
+    height: 38px;
+  }
+}
+
 /* =================================
    HERO SECTION
 ================================= */
@@ -516,6 +645,24 @@ p {
   align-items: center;
   font-size: 28px;
 }
+
+/* HERO BACKGROUND OVERLAY */
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(255, 255, 255, 0.72) 38%,
+    rgba(255, 255, 255, 0.25) 65%,
+    rgba(255, 255, 255, 0.02) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
 
 /* TABLET */
 
@@ -8487,5 +8634,3939 @@ p {
     height: 60px;
   }
 }
+
+
+/* ==========================================
+   PRIVACY POLICY HERO SECTION
+========================================== */
+
+.privacy-hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+
+  display: flex;
+  align-items: flex-start;
+
+  overflow: hidden;
+
+  background-color: #dce8f5;
+  background-image: url('./assets/privacy-hero-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ==========================================
+   BACKGROUND OVERLAY
+========================================== */
+
+.privacy-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(255,255,255,0.96) 0%,
+    rgba(255,255,255,0.88) 32%,
+    rgba(255,255,255,0.35) 53%,
+    rgba(255,255,255,0.02) 75%
+  );
+}
+
+/* ==========================================
+   HERO CONTENT
+========================================== */
+
+.privacy-hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1320px;
+
+  margin: 0 auto;
+
+  /* Header ke neeche content position */
+  padding: 125px 25px 35px;
+}
+
+/* ==========================================
+   PRIVACY LABEL
+========================================== */
+
+.privacy-hero-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 8px;
+}
+
+.privacy-hero-label span {
+  color: #e9ad28;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.privacy-hero-label i {
+  display: block;
+
+  width: 100px;
+  height: 2px;
+
+  background: #e9ad28;
+}
+
+/* ==========================================
+   MAIN HEADING
+========================================== */
+
+.privacy-hero-content h1 {
+  margin: 0 0 14px;
+
+  color: #071a32;
+
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(48px, 5.5vw, 76px);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -1.5px;
+}
+
+.privacy-hero-content h1 span {
+  color: #d9a32e;
+}
+
+/* ==========================================
+   DESCRIPTION
+========================================== */
+
+.privacy-hero-content p {
+  margin: 0 0 20px;
+
+  max-width: 560px;
+
+  color: #071a32;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+/* ==========================================
+   GOLDEN BOOKING BUTTON
+========================================== */
+
+.privacy-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  min-width: 365px;
+  min-height: 72px;
+
+  padding: 13px 22px;
+
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #eeb52e
+  );
+
+  border-radius: 50px;
+
+  color: #071a32;
+  text-decoration: none;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.16);
+
+  transition: all 0.3s ease;
+}
+
+.privacy-hero-btn:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+/* PHONE ICON */
+
+.privacy-hero-phone {
+  flex-shrink: 0;
+
+  font-size: 32px;
+  line-height: 1;
+}
+
+/* BUTTON TEXT */
+
+.privacy-hero-btn-text {
+  display: flex;
+  flex: 1;
+
+  flex-direction: column;
+  gap: 3px;
+}
+
+.privacy-hero-btn-text strong {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.privacy-hero-btn-text small {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* ARROW */
+
+.privacy-hero-arrow {
+  flex-shrink: 0;
+
+  font-size: 26px;
+  font-weight: 800;
+
+  transition: transform 0.3s ease;
+}
+
+.privacy-hero-btn:hover .privacy-hero-arrow {
+  transform: translateX(5px);
+}
+
+/* ==========================================
+   LAPTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+  .privacy-hero-section {
+    min-height: 440px;
+    background-position: 55% center;
+  }
+
+  .privacy-hero-content {
+    padding: 115px 30px 30px;
+  }
+
+  .privacy-hero-content h1 {
+    font-size: 58px;
+  }
+
+  .privacy-hero-content p {
+    font-size: 15px;
+  }
+
+  .privacy-hero-btn {
+    min-width: 330px;
+    min-height: 65px;
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .privacy-hero-section {
+    min-height: 430px;
+    background-position: 60% center;
+  }
+
+  .privacy-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(255,255,255,0.96) 0%,
+      rgba(255,255,255,0.90) 48%,
+      rgba(255,255,255,0.45) 100%
+    );
+  }
+
+  .privacy-hero-content {
+    padding: 110px 25px 30px;
+  }
+
+  .privacy-hero-label span {
+    font-size: 15px;
+  }
+
+  .privacy-hero-content h1 {
+    font-size: 49px;
+  }
+
+  .privacy-hero-content p {
+    font-size: 14px;
+  }
+
+  .privacy-hero-btn {
+    min-width: 305px;
+    min-height: 62px;
+    padding: 11px 17px;
+  }
+
+  .privacy-hero-btn-text strong {
+    font-size: 16px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .privacy-hero-section {
+    min-height: 470px;
+    background-position: 62% center;
+  }
+
+  .privacy-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(255,255,255,0.97) 0%,
+      rgba(255,255,255,0.91) 58%,
+      rgba(255,255,255,0.58) 100%
+    );
+  }
+
+  .privacy-hero-content {
+    padding: 110px 20px 30px;
+  }
+
+  .privacy-hero-label {
+    gap: 9px;
+    margin-bottom: 12px;
+  }
+
+  .privacy-hero-label span {
+    font-size: 13px;
+  }
+
+  .privacy-hero-label i {
+    width: 65px;
+  }
+
+  .privacy-hero-content h1 {
+    font-size: 43px;
+    line-height: 1.05;
+    letter-spacing: -0.8px;
+  }
+
+  .privacy-hero-content p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .privacy-desktop-break {
+    display: none;
+  }
+
+  .privacy-hero-btn {
+    min-width: 280px;
+    min-height: 60px;
+    padding: 10px 15px;
+    gap: 12px;
+  }
+
+  .privacy-hero-phone {
+    font-size: 25px;
+  }
+
+  .privacy-hero-btn-text strong {
+    font-size: 15px;
+  }
+
+  .privacy-hero-btn-text small {
+    font-size: 11px;
+  }
+
+  .privacy-hero-arrow {
+    font-size: 22px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+  .privacy-hero-section {
+    min-height: 400px;
+  }
+
+  .privacy-hero-content {
+    padding: 100px 16px 25px;
+  }
+
+  .privacy-hero-content h1 {
+    font-size: 37px;
+  }
+
+  .privacy-hero-content p {
+    font-size: 12px;
+  }
+
+  .privacy-hero-btn {
+    min-width: 255px;
+    min-height: 57px;
+    padding: 9px 13px;
+    gap: 10px;
+  }
+
+  .privacy-hero-btn-text strong {
+    font-size: 14px;
+  }
+
+  .privacy-hero-btn-text small {
+    font-size: 10px;
+  }
+}
+
+/* ==========================================
+   PRIVACY POLICY CONTENT SECTION
+========================================== */
+
+.privacy-content-section {
+  width: 100%;
+  padding: 55px 25px 65px;
+  background: #ffffff;
+}
+
+.privacy-content-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   INTRO CONTENT
+========================================== */
+
+.privacy-intro {
+  max-width: 950px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.privacy-intro-label {
+  display: inline-block;
+  margin-bottom: 10px;
+
+  color: #e9ad28;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.privacy-intro h2 {
+  margin: 0 0 15px;
+
+  color: #071a32;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.privacy-intro p {
+  margin: 0 0 12px;
+
+  color: #26364b;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.privacy-last-updated {
+  display: inline-block;
+  margin-top: 10px;
+
+  color: #b18420;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ==========================================
+   PRIVACY CONTENT LIST
+========================================== */
+
+.privacy-content-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ==========================================
+   CONTENT ROW
+========================================== */
+
+.privacy-content-row {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: 155px minmax(0, 1fr) 155px;
+  align-items: center;
+
+  gap: 25px;
+}
+
+/* ==========================================
+   ICON POSITIONING
+========================================== */
+
+.privacy-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.privacy-icon-circle {
+  width: 125px;
+  height: 125px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #edf3fc;
+  border: 1px solid #e4ebf6;
+  border-radius: 50%;
+
+  box-shadow: 0 5px 18px rgba(7, 26, 50, 0.05);
+}
+
+.privacy-icon-circle span {
+  font-size: 48px;
+  line-height: 1;
+}
+
+/* First icon on left */
+
+.privacy-content-row.icon-left .privacy-icon-wrap {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.privacy-content-row.icon-left .privacy-section-text {
+  grid-column: 2 / 4;
+  grid-row: 1;
+}
+
+/* Next icon on right */
+
+.privacy-content-row.icon-right .privacy-icon-wrap {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.privacy-content-row.icon-right .privacy-section-text {
+  grid-column: 1 / 3;
+  grid-row: 1;
+}
+
+/* ==========================================
+   SECTION TEXT
+========================================== */
+
+.privacy-section-text {
+  width: 100%;
+  padding: 5px 0;
+}
+
+.privacy-section-text h3 {
+  position: relative;
+
+  margin: 0 0 10px;
+  padding-bottom: 5px;
+
+  color: #071a32;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.privacy-section-text h3::after {
+  content: '';
+
+  display: block;
+  width: 48px;
+  height: 3px;
+
+  margin-top: 7px;
+
+  background: #e9ad28;
+  border-radius: 5px;
+}
+
+.privacy-section-text p {
+  margin: 0 0 10px;
+
+  color: #26364b;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.privacy-section-text ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.privacy-section-text li {
+  margin-bottom: 6px;
+  padding-left: 3px;
+
+  color: #26364b;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.privacy-section-text li::marker {
+  color: #e9ad28;
+}
+
+/* ==========================================
+   PRIVACY CONTACT NOTE
+========================================== */
+
+.privacy-contact-note {
+  margin-top: 55px;
+  padding: 30px 25px;
+
+  text-align: center;
+
+  background: #f4f7fc;
+  border: 1px solid #e8edf5;
+  border-radius: 15px;
+}
+
+.privacy-contact-note h3 {
+  margin: 0 0 10px;
+
+  color: #071a32;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.privacy-contact-note p {
+  max-width: 700px;
+  margin: 0 auto 18px;
+
+  color: #26364b;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.privacy-contact-note a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px 25px;
+
+  color: #071a32;
+  background: linear-gradient(135deg, #ffda65, #eeb52e);
+
+  border-radius: 40px;
+  text-decoration: none;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+
+  transition: all 0.3s ease;
+}
+
+.privacy-contact-note a:hover {
+  background: #071a32;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   LAPTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+  .privacy-content-row {
+    grid-template-columns: 125px minmax(0, 1fr) 125px;
+    gap: 18px;
+  }
+
+  .privacy-icon-circle {
+    width: 105px;
+    height: 105px;
+  }
+
+  .privacy-icon-circle span {
+    font-size: 40px;
+  }
+
+  .privacy-section-text h3 {
+    font-size: 20px;
+  }
+
+  .privacy-section-text p {
+    font-size: 13px;
+  }
+
+  .privacy-section-text li {
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .privacy-content-section {
+    padding: 40px 20px 50px;
+  }
+
+  .privacy-intro {
+    margin-bottom: 35px;
+  }
+
+  .privacy-intro h2 {
+    font-size: 29px;
+  }
+
+  .privacy-content-list {
+    gap: 30px;
+  }
+
+  .privacy-content-row {
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .privacy-content-row.icon-left .privacy-icon-wrap,
+  .privacy-content-row.icon-right .privacy-icon-wrap {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .privacy-content-row.icon-left .privacy-section-text,
+  .privacy-content-row.icon-right .privacy-section-text {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .privacy-icon-circle {
+    width: 80px;
+    height: 80px;
+  }
+
+  .privacy-icon-circle span {
+    font-size: 34px;
+  }
+
+  .privacy-section-text h3 {
+    font-size: 19px;
+  }
+
+  .privacy-section-text p,
+  .privacy-section-text li {
+    font-size: 13px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .privacy-content-section {
+    padding: 35px 16px 40px;
+  }
+
+  .privacy-intro {
+    margin-bottom: 30px;
+  }
+
+  .privacy-intro-label {
+    font-size: 11px;
+  }
+
+  .privacy-intro h2 {
+    font-size: 24px;
+  }
+
+  .privacy-intro p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .privacy-content-list {
+    gap: 28px;
+  }
+
+  .privacy-content-row {
+    grid-template-columns: 60px minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  .privacy-icon-circle {
+    width: 58px;
+    height: 58px;
+  }
+
+  .privacy-icon-circle span {
+    font-size: 27px;
+  }
+
+  .privacy-section-text h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+
+  .privacy-section-text h3::after {
+    width: 38px;
+    height: 2px;
+  }
+
+  .privacy-section-text p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .privacy-section-text ul {
+    padding-left: 17px;
+  }
+
+  .privacy-section-text li {
+    font-size: 11px;
+    line-height: 1.65;
+    margin-bottom: 5px;
+  }
+
+  .privacy-contact-note {
+    margin-top: 35px;
+    padding: 25px 16px;
+  }
+
+  .privacy-contact-note h3 {
+    font-size: 20px;
+  }
+
+  .privacy-contact-note p {
+    font-size: 12px;
+  }
+
+  .privacy-contact-note a {
+    font-size: 13px;
+    padding: 11px 20px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+  .privacy-content-row {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .privacy-icon-circle {
+    width: 46px;
+    height: 46px;
+  }
+
+  .privacy-icon-circle span {
+    font-size: 22px;
+  }
+
+  .privacy-section-text h3 {
+    font-size: 16px;
+  }
+
+  .privacy-section-text p,
+  .privacy-section-text li {
+    font-size: 11px;
+  }
+
+  .privacy-intro h2 {
+    font-size: 22px;
+  }
+}
+
+/* ==========================================
+   PRIVACY CONTENT - WEBSITE TYPOGRAPHY
+   Font: Montserrat Alternates
+========================================== */
+
+.privacy-content-section,
+.privacy-content-section * {
+  font-family: 'Montserrat Alternates', sans-serif;
+}
+
+/* ==========================================
+   INTRO LABEL
+   Desktop: 15px / 600
+========================================== */
+
+.privacy-intro-label {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   INTRO HEADING (H2)
+   Desktop: 32px / 700
+========================================== */
+
+.privacy-intro h2 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* ==========================================
+   INTRO BODY TEXT
+   Desktop: 20px / 500
+========================================== */
+
+.privacy-intro p {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   LAST UPDATED
+========================================== */
+
+.privacy-last-updated {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   CARD / SECTION HEADING
+   Desktop: 19px / 600
+========================================== */
+
+.privacy-section-text h3 {
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ==========================================
+   CARD DESCRIPTION
+   Desktop: 17px / 500
+========================================== */
+
+.privacy-section-text p {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.75;
+}
+
+/* ==========================================
+   CARD LIST TEXT
+   Desktop: 17px / 500
+========================================== */
+
+.privacy-section-text li {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+/* ==========================================
+   PRIVACY CONTACT HEADING
+   Section Heading: 32px / 700
+========================================== */
+
+.privacy-contact-note h3 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* CONTACT DESCRIPTION */
+
+.privacy-contact-note p {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* CONTACT BUTTON */
+
+.privacy-contact-note a {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+  .privacy-intro h2 {
+    font-size: 30px;
+  }
+
+  .privacy-intro p {
+    font-size: 18px;
+  }
+
+  .privacy-section-text h3 {
+    font-size: 19px;
+  }
+
+  .privacy-section-text p,
+  .privacy-section-text li {
+    font-size: 16px;
+  }
+
+  .privacy-contact-note h3 {
+    font-size: 28px;
+  }
+
+  .privacy-contact-note p {
+    font-size: 16px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .privacy-content-section {
+    padding: 40px 20px 50px;
+  }
+
+  .privacy-intro-label {
+    font-size: 13px;
+  }
+
+  .privacy-intro h2 {
+    font-size: 27px;
+  }
+
+  .privacy-intro p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .privacy-section-text h3 {
+    font-size: 18px;
+  }
+
+  .privacy-section-text p,
+  .privacy-section-text li {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .privacy-contact-note h3 {
+    font-size: 25px;
+  }
+
+  .privacy-contact-note p {
+    font-size: 15px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+  .privacy-intro-label {
+    font-size: 12px;
+  }
+
+  .privacy-intro h2 {
+    font-size: 24px;
+  }
+
+  .privacy-intro p {
+    font-size: 15px;
+  }
+
+  .privacy-section-text h3 {
+    font-size: 17px;
+  }
+
+  .privacy-section-text p,
+  .privacy-section-text li {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .privacy-contact-note h3 {
+    font-size: 22px;
+  }
+
+  .privacy-contact-note p {
+    font-size: 14px;
+  }
+
+  .privacy-contact-note a {
+    font-size: 14px;
+  }
+}
+
+/* ==========================================
+   TERMS & CONDITIONS HERO
+========================================== */
+
+.terms-hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 490px;
+
+  display: flex;
+  align-items: flex-start;
+
+  overflow: hidden;
+
+  background-color: #e6edf7;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ==========================================
+   BACKGROUND OVERLAY
+========================================== */
+
+.terms-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(255,255,255,0.96) 0%,
+    rgba(255,255,255,0.88) 34%,
+    rgba(255,255,255,0.30) 57%,
+    rgba(255,255,255,0.02) 100%
+  );
+}
+
+/* ==========================================
+   HERO CONTENT
+========================================== */
+
+.terms-hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1320px;
+
+  margin: 0 auto;
+
+  padding: 125px 25px 35px;
+}
+
+/* ==========================================
+   LABEL
+========================================== */
+
+.terms-hero-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 8px;
+}
+
+.terms-hero-label span {
+  color: #e9ad28;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.terms-hero-label i {
+  display: block;
+
+  width: 85px;
+  height: 2px;
+
+  background: #e9ad28;
+}
+
+/* ==========================================
+   MAIN HEADING
+========================================== */
+
+.terms-hero-content h1 {
+  margin: 0 0 14px;
+
+  color: #071a32;
+
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 76px;
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -1.5px;
+}
+
+.terms-hero-content h1 span {
+  color: #d9a32e;
+}
+
+/* ==========================================
+   DESCRIPTION
+========================================== */
+
+.terms-hero-content p {
+  margin: 0 0 20px;
+
+  max-width: 550px;
+
+  color: #071a32;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   BOOKING BUTTON
+========================================== */
+
+.terms-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  min-width: 365px;
+  min-height: 72px;
+
+  padding: 13px 22px;
+
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #eeb52e
+  );
+
+  border-radius: 50px;
+
+  color: #071a32;
+  text-decoration: none;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.16);
+
+  transition: all 0.3s ease;
+}
+
+.terms-hero-btn:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+/* PHONE ICON */
+
+.terms-hero-phone {
+  flex-shrink: 0;
+
+  font-size: 32px;
+  line-height: 1;
+}
+
+/* BUTTON TEXT */
+
+.terms-hero-btn-text {
+  display: flex;
+  flex: 1;
+
+  flex-direction: column;
+  gap: 3px;
+}
+
+.terms-hero-btn-text strong {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.terms-hero-btn-text small {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ARROW */
+
+.terms-hero-arrow {
+  flex-shrink: 0;
+
+  font-size: 26px;
+  font-weight: 800;
+
+  transition: transform 0.3s ease;
+}
+
+.terms-hero-btn:hover .terms-hero-arrow {
+  transform: translateX(5px);
+}
+
+/* ==========================================
+   LAPTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+  .terms-hero-section {
+    min-height: 450px;
+    background-position: 55% center;
+  }
+
+  .terms-hero-content {
+    padding: 115px 30px 30px;
+  }
+
+  .terms-hero-content h1 {
+    font-size: 62px;
+  }
+
+  .terms-hero-content p {
+    font-size: 18px;
+  }
+
+  .terms-hero-btn {
+    min-width: 340px;
+    min-height: 68px;
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .terms-hero-section {
+    min-height: 430px;
+    background-position: 60% center;
+  }
+
+  .terms-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(255,255,255,0.96) 0%,
+      rgba(255,255,255,0.90) 50%,
+      rgba(255,255,255,0.45) 100%
+    );
+  }
+
+  .terms-hero-content {
+    padding: 110px 25px 30px;
+  }
+
+  .terms-hero-content h1 {
+    font-size: 52px;
+  }
+
+  .terms-hero-content p {
+    font-size: 16px;
+  }
+
+  .terms-hero-btn {
+    min-width: 315px;
+    min-height: 65px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .terms-hero-section {
+    min-height: 460px;
+    background-position: 62% center;
+  }
+
+  .terms-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(255,255,255,0.97) 0%,
+      rgba(255,255,255,0.91) 58%,
+      rgba(255,255,255,0.58) 100%
+    );
+  }
+
+  .terms-hero-content {
+    padding: 110px 20px 30px;
+  }
+
+  .terms-hero-label {
+    gap: 9px;
+    margin-bottom: 12px;
+  }
+
+  .terms-hero-label span {
+    font-size: 13px;
+  }
+
+  .terms-hero-label i {
+    width: 60px;
+  }
+
+  .terms-hero-content h1 {
+    font-size: 43px;
+    line-height: 1.05;
+    letter-spacing: -0.8px;
+  }
+
+  .terms-hero-content p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .terms-desktop-break {
+    display: none;
+  }
+
+  .terms-hero-btn {
+    min-width: 280px;
+    min-height: 60px;
+    padding: 10px 15px;
+    gap: 12px;
+  }
+
+  .terms-hero-phone {
+    font-size: 25px;
+  }
+
+  .terms-hero-btn-text strong {
+    font-size: 15px;
+  }
+
+  .terms-hero-btn-text small {
+    font-size: 11px;
+  }
+
+  .terms-hero-arrow {
+    font-size: 22px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+  .terms-hero-section {
+    min-height: 420px;
+  }
+
+  .terms-hero-content {
+    padding: 100px 16px 25px;
+  }
+
+  .terms-hero-content h1 {
+    font-size: 37px;
+  }
+
+  .terms-hero-content p {
+    font-size: 14px;
+  }
+
+  .terms-hero-btn {
+    min-width: 255px;
+    min-height: 57px;
+    padding: 9px 13px;
+    gap: 10px;
+  }
+
+  .terms-hero-btn-text strong {
+    font-size: 14px;
+  }
+
+  .terms-hero-btn-text small {
+    font-size: 10px;
+  }
+}
+
+/* ==========================================
+   TERMS & CONDITIONS CONTENT SECTION
+========================================== */
+
+.terms-content-section {
+  width: 100%;
+  padding: 65px 25px 75px;
+  background: #ffffff;
+  font-family: 'Montserrat Alternates', sans-serif;
+}
+
+.terms-content-container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.terms-content-heading {
+  max-width: 800px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.terms-content-heading span {
+  display: inline-block;
+  margin-bottom: 9px;
+
+  color: #e5ae32;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+.terms-content-heading h2 {
+  margin: 0 0 12px;
+
+  color: #071a32;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.terms-content-heading p {
+  margin: 0;
+
+  color: #344154;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   TERMS CARDS LIST
+========================================== */
+
+.terms-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ==========================================
+   INDIVIDUAL TERMS CARD
+========================================== */
+
+.terms-info-card {
+  width: 100%;
+  min-height: 112px;
+
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  padding: 17px 25px;
+
+  background: #f8f9fc;
+  border: 1px solid #e9edf4;
+  border-radius: 22px;
+
+  box-shadow: 0 3px 12px rgba(7, 26, 50, 0.045);
+
+  transition: all 0.3s ease;
+}
+
+.terms-info-card:hover {
+  background: #ffffff;
+  border-color: #e6c36b;
+  box-shadow: 0 6px 18px rgba(7, 26, 50, 0.08);
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   ROUND ICON
+========================================== */
+
+.terms-info-icon {
+  width: 78px;
+  height: 78px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #071a32;
+  border-radius: 50%;
+
+  box-shadow: 0 4px 10px rgba(7, 26, 50, 0.12);
+}
+
+.terms-info-icon span {
+  font-size: 35px;
+  line-height: 1;
+}
+
+/* ==========================================
+   GOLDEN VERTICAL DIVIDER
+========================================== */
+
+.terms-info-divider {
+  width: 2px;
+  min-height: 65px;
+  flex-shrink: 0;
+
+  background: #edbd43;
+  border-radius: 5px;
+}
+
+/* ==========================================
+   TERMS TEXT
+========================================== */
+
+.terms-info-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.terms-info-text h3 {
+  margin: 0 0 5px;
+
+  color: #071a32;
+
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.terms-info-text p {
+  margin: 0;
+
+  color: #273448;
+
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   FINAL ACCEPTANCE NOTE
+========================================== */
+
+.terms-acceptance-note {
+  margin-top: 30px;
+  padding: 28px 30px;
+
+  text-align: center;
+
+  background: #071a32;
+  border-radius: 18px;
+}
+
+.terms-acceptance-note h3 {
+  margin: 0 0 9px;
+
+  color: #f4c34f;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.terms-acceptance-note p {
+  max-width: 750px;
+  margin: 0 auto;
+
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   LAPTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+  .terms-content-section {
+    padding: 55px 22px 65px;
+  }
+
+  .terms-info-card {
+    gap: 18px;
+    padding: 16px 20px;
+  }
+
+  .terms-info-icon {
+    width: 68px;
+    height: 68px;
+  }
+
+  .terms-info-icon span {
+    font-size: 31px;
+  }
+
+  .terms-info-text h3 {
+    font-size: 18px;
+  }
+
+  .terms-info-text p {
+    font-size: 16px;
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .terms-content-section {
+    padding: 45px 20px 55px;
+  }
+
+  .terms-content-heading {
+    margin-bottom: 28px;
+  }
+
+  .terms-content-heading h2 {
+    font-size: 28px;
+  }
+
+  .terms-content-heading p {
+    font-size: 16px;
+  }
+
+  .terms-info-card {
+    min-height: 100px;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 17px;
+  }
+
+  .terms-info-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .terms-info-icon span {
+    font-size: 27px;
+  }
+
+  .terms-info-divider {
+    min-height: 58px;
+  }
+
+  .terms-info-text h3 {
+    font-size: 17px;
+  }
+
+  .terms-info-text p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .terms-acceptance-note {
+    padding: 25px 20px;
+  }
+
+  .terms-acceptance-note h3 {
+    font-size: 21px;
+  }
+
+  .terms-acceptance-note p {
+    font-size: 15px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .terms-content-section {
+    padding: 38px 15px 45px;
+  }
+
+  .terms-content-heading h2 {
+    font-size: 25px;
+  }
+
+  .terms-content-heading p {
+    font-size: 15px;
+  }
+
+  .terms-cards-list {
+    gap: 12px;
+  }
+
+  .terms-info-card {
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px 12px;
+    border-radius: 15px;
+  }
+
+  .terms-info-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .terms-info-icon span {
+    font-size: 22px;
+  }
+
+  .terms-info-divider {
+    min-height: 48px;
+  }
+
+  .terms-info-text h3 {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .terms-info-text p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .terms-acceptance-note {
+    margin-top: 22px;
+    padding: 22px 16px;
+  }
+
+  .terms-acceptance-note h3 {
+    font-size: 19px;
+  }
+
+  .terms-acceptance-note p {
+    font-size: 14px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+  .terms-content-section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .terms-info-card {
+    gap: 9px;
+    padding: 13px 9px;
+  }
+
+  .terms-info-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .terms-info-icon span {
+    font-size: 19px;
+  }
+
+  .terms-info-divider {
+    min-height: 45px;
+  }
+
+  .terms-info-text h3 {
+    font-size: 15px;
+  }
+
+  .terms-info-text p {
+    font-size: 13px;
+  }
+}
+
+
+/* ==========================================
+   REFUND POLICY HERO SECTION
+========================================== */
+
+.refund-hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+
+  display: flex;
+  align-items: center;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+  font-family: 'Montserrat Alternates', sans-serif;
+}
+
+/* OVERLAY */
+
+.refund-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(255, 255, 255, 0.91) 35%,
+    rgba(255, 255, 255, 0.35) 58%,
+    rgba(255, 255, 255, 0.02) 100%
+  );
+}
+
+/* CONTAINER */
+
+.refund-hero-container {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1320px;
+
+  margin: 0 auto;
+  padding: 125px 25px 55px;
+}
+
+/* CONTENT */
+
+.refund-hero-content {
+  width: 48%;
+  max-width: 610px;
+}
+
+/* LABEL */
+
+.refund-hero-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 12px;
+
+  color: #e5aa28;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.refund-hero-label span {
+  width: 65px;
+  height: 2px;
+  background: #e5aa28;
+}
+
+/* HEADING */
+
+.refund-hero-content h1 {
+  margin: 0 0 17px;
+
+  color: #071a32;
+
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.refund-hero-content h1 span {
+  display: block;
+  color: #dca52d;
+}
+
+/* DESCRIPTION */
+
+.refund-hero-content p {
+  max-width: 570px;
+
+  margin: 0 0 25px;
+
+  color: #071a32;
+
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+/* BOOKING BUTTON */
+
+.refund-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  min-width: 365px;
+  min-height: 76px;
+
+  padding: 12px 22px;
+
+  background: linear-gradient(
+    135deg,
+    #ffdc70,
+    #eeb52e
+  );
+
+  border-radius: 50px;
+
+  color: #071a32;
+  text-decoration: none;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.16);
+
+  transition: all 0.3s ease;
+}
+
+.refund-hero-btn:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.refund-hero-phone {
+  flex-shrink: 0;
+  font-size: 34px;
+  line-height: 1;
+}
+
+.refund-hero-btn-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.refund-hero-btn-text strong {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.refund-hero-btn-text small {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.refund-hero-arrow {
+  flex-shrink: 0;
+  font-size: 27px;
+  font-weight: 800;
+  transition: transform 0.3s ease;
+}
+
+.refund-hero-btn:hover .refund-hero-arrow {
+  transform: translateX(5px);
+}
+
+/* ==========================================
+   LAPTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+  .refund-hero-section {
+    min-height: 420px;
+  }
+
+  .refund-hero-content {
+    width: 52%;
+  }
+
+  .refund-hero-content h1 {
+    font-size: 38px;
+  }
+
+  .refund-hero-content p {
+    font-size: 18px;
+  }
+
+  .refund-hero-btn {
+    min-width: 330px;
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .refund-hero-section {
+    min-height: 410px;
+    background-position: 60% center;
+  }
+
+  .refund-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(255,255,255,0.96) 0%,
+      rgba(255,255,255,0.90) 55%,
+      rgba(255,255,255,0.35) 100%
+    );
+  }
+
+  .refund-hero-container {
+    padding: 115px 22px 45px;
+  }
+
+  .refund-hero-content {
+    width: 65%;
+  }
+
+  .refund-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .refund-hero-content p {
+    font-size: 16px;
+  }
+
+  .refund-hero-btn {
+    min-width: 300px;
+    min-height: 68px;
+  }
+
+  .refund-hero-btn-text strong {
+    font-size: 16px;
+  }
+
+  .refund-hero-btn-text small {
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .refund-hero-section {
+    min-height: 430px;
+    background-position: 65% center;
+  }
+
+  .refund-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(255,255,255,0.96) 0%,
+      rgba(255,255,255,0.91) 70%,
+      rgba(255,255,255,0.70) 100%
+    );
+  }
+
+  .refund-hero-container {
+    padding: 110px 18px 40px;
+  }
+
+  .refund-hero-content {
+    width: 100%;
+    max-width: 440px;
+  }
+
+  .refund-hero-label {
+    font-size: 13px;
+  }
+
+  .refund-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .refund-hero-content p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .refund-hero-btn {
+    min-width: 0;
+    width: 100%;
+    max-width: 340px;
+    min-height: 65px;
+    padding: 11px 17px;
+    gap: 10px;
+  }
+
+  .refund-hero-phone {
+    font-size: 28px;
+  }
+
+  .refund-hero-btn-text strong {
+    font-size: 15px;
+  }
+
+  .refund-hero-btn-text small {
+    font-size: 11px;
+  }
+
+  .refund-hero-arrow {
+    font-size: 23px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+  .refund-hero-content h1 {
+    font-size: 29px;
+  }
+
+  .refund-hero-content p {
+    font-size: 15px;
+  }
+
+  .refund-hero-btn {
+    padding: 10px 13px;
+  }
+
+  .refund-hero-btn-text strong {
+    font-size: 14px;
+  }
+
+  .refund-hero-btn-text small {
+    font-size: 10px;
+  }
+}
+
+/* ==========================================
+   REFUND POLICY CONTENT SECTION
+========================================== */
+
+.refund-content-section {
+  width: 100%;
+  padding: 90px 25px;
+  background: #f8f9fb;
+  font-family: 'Montserrat Alternates', sans-serif;
+}
+
+.refund-content-container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* INTRO */
+
+.refund-content-intro {
+  max-width: 850px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.refund-content-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #dca52d;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.refund-content-intro h2 {
+  margin: 0 0 20px;
+  color: #071a32;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.refund-content-intro h2 span {
+  color: #dca52d;
+  margin-left: 8px;
+}
+
+.refund-content-intro p {
+  margin: 0;
+  color: #626d7b;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+/* IMPORTANT NOTICE */
+
+.refund-policy-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 1050px;
+  margin: 0 auto 45px;
+  padding: 25px 30px;
+  background: #fff8e9;
+  border-left: 4px solid #dca52d;
+  border-radius: 8px;
+}
+
+.refund-notice-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  background: #dca52d;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.refund-policy-notice h3 {
+  margin: 0 0 8px;
+  color: #071a32;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.refund-policy-notice p {
+  margin: 0;
+  color: #626d7b;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* POLICY GRID */
+
+.refund-policy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* POLICY CARDS */
+
+.refund-policy-card {
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 12px;
+  box-shadow: 0 5px 22px rgba(7, 26, 50, 0.045);
+  transition: all 0.3s ease;
+}
+
+.refund-policy-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(7, 26, 50, 0.09);
+  border-color: #e5c77e;
+}
+
+/* CARD HEADING */
+
+.refund-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.refund-card-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  background: #fff4d9;
+  color: #c58c16;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.refund-card-heading h3 {
+  margin: 0;
+  color: #071a32;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* CARD DESCRIPTION */
+
+.refund-card-description {
+  margin: 0 0 18px;
+  color: #586474;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.75;
+}
+
+/* CARD LIST */
+
+.refund-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.refund-card-list li {
+  position: relative;
+  padding-left: 24px;
+  color: #586474;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.refund-card-list li::before {
+  content: "✓";
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #dca52d;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+/* CARD NOTE */
+
+.refund-card-note {
+  margin-top: 20px;
+  padding: 15px 18px;
+  background: #fff8e9;
+  border-radius: 7px;
+  border-left: 3px solid #dca52d;
+  color: #596474;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* BOTTOM CONTACT SECTION */
+
+.refund-content-footer {
+  margin-top: 55px;
+  padding: 45px 25px;
+  background: #071a32;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.refund-content-footer h3 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.refund-content-footer p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.refund-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px 28px;
+  background: linear-gradient(135deg, #ffdc70, #eeb52e);
+  border-radius: 50px;
+  color: #071a32;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.refund-contact-btn:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+.refund-contact-btn span {
+  font-size: 22px;
+  transition: transform 0.3s ease;
+}
+
+.refund-contact-btn:hover span {
+  transform: translateX(5px);
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+
+  .refund-content-section {
+    padding: 70px 22px;
+  }
+
+  .refund-policy-grid {
+    gap: 20px;
+  }
+
+  .refund-policy-card {
+    padding: 25px;
+  }
+
+  .refund-card-heading h3 {
+    font-size: 18px;
+  }
+
+  .refund-card-description {
+    font-size: 16px;
+  }
+
+  .refund-card-list li {
+    font-size: 15px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .refund-content-section {
+    padding: 55px 18px;
+  }
+
+  .refund-content-intro {
+    margin-bottom: 30px;
+  }
+
+  .refund-content-label {
+    font-size: 13px;
+  }
+
+  .refund-content-intro h2 {
+    font-size: 27px;
+  }
+
+  .refund-content-intro h2 span {
+    display: block;
+    margin-left: 0;
+  }
+
+  .refund-content-intro p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .refund-policy-notice {
+    gap: 13px;
+    padding: 20px 17px;
+    margin-bottom: 30px;
+  }
+
+  .refund-notice-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 17px;
+  }
+
+  .refund-policy-notice h3 {
+    font-size: 17px;
+  }
+
+  .refund-policy-notice p {
+    font-size: 14px;
+  }
+
+  .refund-policy-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .refund-policy-card {
+    padding: 22px 19px;
+  }
+
+  .refund-card-heading {
+    gap: 12px;
+  }
+
+  .refund-card-number {
+    width: 39px;
+    height: 39px;
+    font-size: 15px;
+  }
+
+  .refund-card-heading h3 {
+    font-size: 17px;
+  }
+
+  .refund-card-description {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .refund-card-list li {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .refund-card-note {
+    font-size: 14px;
+    padding: 13px;
+  }
+
+  .refund-content-footer {
+    margin-top: 35px;
+    padding: 35px 20px;
+  }
+
+  .refund-content-footer h3 {
+    font-size: 21px;
+  }
+
+  .refund-content-footer p {
+    font-size: 15px;
+  }
+
+  .refund-contact-btn {
+    padding: 13px 23px;
+    font-size: 14px;
+  }
+}
+
+/* ==========================================
+   BOOKING PROCESS HERO SECTION
+========================================== */
+
+.booking-process-hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+
+  display: flex;
+  align-items: center;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+  font-family: 'Montserrat Alternates', sans-serif;
+}
+
+/* OVERLAY */
+
+.booking-process-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(255, 255, 255, 0.91) 35%,
+    rgba(255, 255, 255, 0.35) 58%,
+    rgba(255, 255, 255, 0.02) 100%
+  );
+}
+
+/* CONTAINER */
+
+.booking-process-hero-container {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1320px;
+
+  margin: 0 auto;
+  padding: 125px 25px 55px;
+}
+
+/* CONTENT */
+
+.booking-process-hero-content {
+  width: 55%;
+  max-width: 680px;
+}
+
+/* LABEL */
+
+.booking-process-hero-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 12px;
+
+  color: #e5aa28;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.booking-process-hero-label span {
+  width: 65px;
+  height: 2px;
+  background: #e5aa28;
+}
+
+/* HEADING */
+
+.booking-process-hero-content h1 {
+  margin: 0 0 17px;
+
+  color: #071a32;
+
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.booking-process-hero-content h1 span {
+  display: block;
+  color: #dca52d;
+}
+
+/* DESCRIPTION */
+
+.booking-process-hero-content p {
+  max-width: 590px;
+
+  margin: 0 0 25px;
+
+  color: #071a32;
+
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+/* BOOKING BUTTON */
+
+.booking-process-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  min-width: 365px;
+  min-height: 76px;
+
+  padding: 12px 22px;
+
+  background: linear-gradient(
+    135deg,
+    #ffdc70,
+    #eeb52e
+  );
+
+  border-radius: 50px;
+
+  color: #071a32;
+  text-decoration: none;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.16);
+
+  transition: all 0.3s ease;
+}
+
+.booking-process-hero-btn:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.booking-process-hero-phone {
+  flex-shrink: 0;
+  font-size: 34px;
+  line-height: 1;
+}
+
+.booking-process-hero-btn-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.booking-process-hero-btn-text strong {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.booking-process-hero-btn-text small {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.booking-process-hero-arrow {
+  flex-shrink: 0;
+  font-size: 27px;
+  font-weight: 800;
+  transition: transform 0.3s ease;
+}
+
+.booking-process-hero-btn:hover .booking-process-hero-arrow {
+  transform: translateX(5px);
+}
+
+/* ==========================================
+   LAPTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+  .booking-process-hero-section {
+    min-height: 420px;
+  }
+
+  .booking-process-hero-content {
+    width: 60%;
+  }
+
+  .booking-process-hero-content h1 {
+    font-size: 38px;
+  }
+
+  .booking-process-hero-content p {
+    font-size: 18px;
+  }
+
+  .booking-process-hero-btn {
+    min-width: 330px;
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .booking-process-hero-section {
+    min-height: 410px;
+    background-position: 60% center;
+  }
+
+  .booking-process-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(255,255,255,0.96) 0%,
+      rgba(255,255,255,0.90) 55%,
+      rgba(255,255,255,0.35) 100%
+    );
+  }
+
+  .booking-process-hero-container {
+    padding: 115px 22px 45px;
+  }
+
+  .booking-process-hero-content {
+    width: 70%;
+  }
+
+  .booking-process-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .booking-process-hero-content p {
+    font-size: 16px;
+  }
+
+  .booking-process-hero-btn {
+    min-width: 300px;
+    min-height: 68px;
+  }
+
+  .booking-process-hero-btn-text strong {
+    font-size: 16px;
+  }
+
+  .booking-process-hero-btn-text small {
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .booking-process-hero-section {
+    min-height: 430px;
+    background-position: 65% center;
+  }
+
+  .booking-process-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(255,255,255,0.96) 0%,
+      rgba(255,255,255,0.91) 70%,
+      rgba(255,255,255,0.70) 100%
+    );
+  }
+
+  .booking-process-hero-container {
+    padding: 110px 18px 40px;
+  }
+
+  .booking-process-hero-content {
+    width: 100%;
+    max-width: 440px;
+  }
+
+  .booking-process-hero-label {
+    font-size: 13px;
+  }
+
+  .booking-process-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .booking-process-hero-content p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .booking-process-hero-btn {
+    min-width: 0;
+    width: 100%;
+    max-width: 340px;
+    min-height: 65px;
+    padding: 11px 17px;
+    gap: 10px;
+  }
+
+  .booking-process-hero-phone {
+    font-size: 28px;
+  }
+
+  .booking-process-hero-btn-text strong {
+    font-size: 15px;
+  }
+
+  .booking-process-hero-btn-text small {
+    font-size: 11px;
+  }
+
+  .booking-process-hero-arrow {
+    font-size: 23px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+  .booking-process-hero-content h1 {
+    font-size: 29px;
+  }
+
+  .booking-process-hero-content p {
+    font-size: 15px;
+  }
+
+  .booking-process-hero-btn {
+    padding: 10px 13px;
+  }
+
+  .booking-process-hero-btn-text strong {
+    font-size: 14px;
+  }
+
+  .booking-process-hero-btn-text small {
+    font-size: 10px;
+  }
+}
+
+/* =========================================
+   BOOKING PROCESS CONTENT SECTION
+========================================= */
+
+.booking-process-content-section {
+  width: 100%;
+  padding: 90px 25px;
+  background: #ffffff;
+}
+
+.booking-process-content-container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* INTRO */
+
+.booking-process-intro {
+  max-width: 900px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.booking-process-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #dca52d;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.booking-process-section-label span {
+  display: inline-block;
+  width: 35px;
+  height: 2px;
+  background: #dca52d;
+}
+
+.booking-process-intro h2,
+.booking-process-benefits-heading h2 {
+  color: #071a32;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 20px;
+}
+
+.booking-process-intro h2 span,
+.booking-process-benefits-heading h2 span {
+  color: #dca52d;
+}
+
+.booking-process-intro p,
+.booking-process-benefits-heading p {
+  color: #626b78;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.8;
+  margin: 0 0 10px;
+}
+
+/* BOOKING STEP CARDS */
+
+.booking-process-steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  align-items: stretch;
+}
+
+.booking-process-step-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 8px 35px rgba(7, 26, 50, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.booking-process-step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(7, 26, 50, 0.11);
+}
+
+.booking-process-step-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.booking-process-step-number {
+  color: #dca52d;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.booking-process-step-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff7e5;
+  color: #dca52d;
+  border-radius: 50%;
+  font-size: 25px;
+}
+
+.booking-process-step-card h3 {
+  color: #071a32;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+.booking-process-step-description {
+  color: #697383;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.booking-process-step-divider {
+  width: 100%;
+  height: 1px;
+  background: #e9edf1;
+  margin: 25px 0;
+}
+
+.booking-process-step-card h4 {
+  color: #071a32;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 20px;
+}
+
+.booking-process-step-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+  flex: 1;
+}
+
+.booking-process-step-card ul li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #626b78;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.booking-process-check {
+  flex-shrink: 0;
+  width: 21px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff5dc;
+  color: #c18b13;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.booking-process-step-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  align-self: flex-start;
+  min-width: 175px;
+  padding: 14px 22px;
+  background: linear-gradient(135deg, #ffdc70, #eeb52e);
+  color: #071a32;
+  text-decoration: none;
+  border-radius: 7px;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.booking-process-step-btn:hover {
+  background: #071a32;
+  color: #ffffff;
+}
+
+.booking-process-step-btn span {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.booking-process-step-btn:hover span {
+  transform: translateX(5px);
+}
+
+/* BENEFITS SECTION */
+
+.booking-process-benefits {
+  margin-top: 100px;
+}
+
+.booking-process-benefits-heading {
+  max-width: 750px;
+  text-align: center;
+  margin: 0 auto 45px;
+}
+
+.booking-process-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.booking-process-benefit-card {
+  background: #f7f8fa;
+  border: 1px solid #edf0f3;
+  border-radius: 12px;
+  padding: 28px 22px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.booking-process-benefit-card:hover {
+  background: #071a32;
+  transform: translateY(-5px);
+}
+
+.booking-process-benefit-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff1cc;
+  border-radius: 50%;
+  font-size: 23px;
+  margin: 0 auto 18px;
+}
+
+.booking-process-benefit-card h3 {
+  color: #071a32;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.booking-process-benefit-card p {
+  color: #697383;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.booking-process-benefit-card:hover h3 {
+  color: #ffdc70;
+}
+
+.booking-process-benefit-card:hover p {
+  color: #e1e6ec;
+}
+
+/* IMPORTANT NOTE */
+
+.booking-process-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #fff9eb;
+  border: 1px solid #f3dfad;
+  border-radius: 12px;
+  padding: 25px 28px;
+  margin-top: 55px;
+}
+
+.booking-process-note-icon {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dca52d;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.booking-process-note h3 {
+  color: #071a32;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.booking-process-note p {
+  color: #626b78;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .booking-process-benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .booking-process-step-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .booking-process-content-section {
+    padding: 65px 22px;
+  }
+
+  .booking-process-steps {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .booking-process-intro h2,
+  .booking-process-benefits-heading h2 {
+    font-size: 28px;
+  }
+
+  .booking-process-benefits {
+    margin-top: 70px;
+  }
+}
+
+@media (max-width: 600px) {
+  .booking-process-content-section {
+    padding: 50px 18px;
+  }
+
+  .booking-process-intro {
+    margin-bottom: 35px;
+  }
+
+  .booking-process-intro h2,
+  .booking-process-benefits-heading h2 {
+    font-size: 24px;
+  }
+
+  .booking-process-intro p,
+  .booking-process-benefits-heading p {
+    font-size: 15px;
+  }
+
+  .booking-process-step-card {
+    padding: 24px 20px;
+  }
+
+  .booking-process-step-number {
+    font-size: 35px;
+  }
+
+  .booking-process-step-card h3 {
+    font-size: 21px;
+  }
+
+  .booking-process-step-card ul li {
+    font-size: 14px;
+  }
+
+  .booking-process-benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .booking-process-note {
+    padding: 20px 17px;
+    gap: 12px;
+  }
+
+  .booking-process-note p {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   DISCLAIMER HERO SECTION
+========================================= */
+
+.disclaimer-hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 540px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.disclaimer-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 26, 50, 0.96) 0%,
+    rgba(7, 26, 50, 0.86) 45%,
+    rgba(7, 26, 50, 0.25) 100%
+  );
+}
+
+.disclaimer-hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 125px 25px 55px;
+}
+
+.disclaimer-hero-content {
+  max-width: 720px;
+}
+
+.disclaimer-hero-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e5aa28;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 22px;
+}
+
+.disclaimer-hero-label span {
+  width: 40px;
+  height: 2px;
+  background: #e5aa28;
+}
+
+.disclaimer-hero-content h1 {
+  color: #ffffff;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 20px;
+}
+
+.disclaimer-hero-content h1 span {
+  display: block;
+  color: #e5aa28;
+}
+
+.disclaimer-hero-content p {
+  color: #e5eaf0;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.8;
+  margin: 0 0 30px;
+}
+
+.disclaimer-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #ffdc70, #eeb52e);
+  border-radius: 7px;
+  color: #071a32;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.disclaimer-hero-btn:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+.disclaimer-hero-phone {
+  font-size: 24px;
+}
+
+.disclaimer-hero-btn-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.disclaimer-hero-btn-text strong {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.disclaimer-hero-btn-text small {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.disclaimer-hero-arrow {
+  font-size: 22px;
+  margin-left: 10px;
+}
+
+/* =========================================
+   DISCLAIMER CONTENT SECTION
+========================================= */
+
+.disclaimer-content-section {
+  width: 100%;
+  padding: 85px 25px;
+  background: #ffffff;
+}
+
+.disclaimer-content-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.disclaimer-intro {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.disclaimer-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #dca52d;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.disclaimer-section-label span {
+  width: 35px;
+  height: 2px;
+  background: #dca52d;
+}
+
+.disclaimer-intro h2,
+.disclaimer-contact h2 {
+  color: #071a32;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 18px;
+}
+
+.disclaimer-intro h2 span,
+.disclaimer-contact h2 span {
+  color: #dca52d;
+}
+
+.disclaimer-intro p,
+.disclaimer-contact p {
+  color: #626b78;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* NOTICE BOX */
+
+.disclaimer-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 25px 28px;
+  background: #fff9eb;
+  border: 1px solid #f3dfad;
+  border-radius: 12px;
+  margin-bottom: 35px;
+}
+
+.disclaimer-notice-icon {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dca52d;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.disclaimer-notice h3 {
+  color: #071a32;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 9px;
+}
+
+.disclaimer-notice p {
+  color: #626b78;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* DISCLAIMER CARDS */
+
+.disclaimer-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.disclaimer-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 26px 30px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 12px;
+  box-shadow: 0 5px 22px rgba(7, 26, 50, 0.045);
+  transition: all 0.3s ease;
+}
+
+.disclaimer-card:hover {
+  border-color: #e5c36e;
+  transform: translateX(4px);
+  box-shadow: 0 8px 25px rgba(7, 26, 50, 0.08);
+}
+
+.disclaimer-card-number {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff5dc;
+  color: #c18b13;
+  border-radius: 10px;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.disclaimer-card-content h3 {
+  color: #071a32;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 2px 0 10px;
+}
+
+.disclaimer-card-content p {
+  color: #626b78;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* CONTACT CTA */
+
+.disclaimer-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 40px;
+  margin-top: 55px;
+  background: #071a32;
+  border-radius: 15px;
+}
+
+.disclaimer-contact h2 {
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.disclaimer-contact p {
+  max-width: 720px;
+  color: #d8e0e9;
+}
+
+.disclaimer-contact-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px 24px;
+  background: linear-gradient(135deg, #ffdc70, #eeb52e);
+  color: #071a32;
+  border-radius: 7px;
+  text-decoration: none;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.disclaimer-contact-btn:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+.disclaimer-contact-btn span {
+  font-size: 20px;
+}
+
+/* =========================================
+   DISCLAIMER RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+  .disclaimer-contact {
+    padding: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .disclaimer-hero-container {
+    padding: 115px 22px 45px;
+  }
+
+  .disclaimer-hero-content h1 {
+    font-size: 36px;
+  }
+
+  .disclaimer-content-section {
+    padding: 65px 22px;
+  }
+
+  .disclaimer-intro h2,
+  .disclaimer-contact h2 {
+    font-size: 28px;
+  }
+
+  .disclaimer-contact {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .disclaimer-hero-section {
+    min-height: 480px;
+  }
+
+  .disclaimer-hero-container {
+    padding: 110px 18px 40px;
+  }
+
+  .disclaimer-hero-content h1 {
+    font-size: 29px;
+  }
+
+  .disclaimer-hero-content p {
+    font-size: 15px;
+  }
+
+  .disclaimer-content-section {
+    padding: 50px 18px;
+  }
+
+  .disclaimer-intro h2,
+  .disclaimer-contact h2 {
+    font-size: 24px;
+  }
+
+  .disclaimer-intro p {
+    font-size: 14px;
+  }
+
+  .disclaimer-notice {
+    padding: 20px 17px;
+    gap: 12px;
+  }
+
+  .disclaimer-notice p {
+    font-size: 14px;
+  }
+
+  .disclaimer-card {
+    gap: 15px;
+    padding: 22px 17px;
+  }
+
+  .disclaimer-card-number {
+    width: 40px;
+    height: 40px;
+    font-size: 15px;
+  }
+
+  .disclaimer-card-content h3 {
+    font-size: 16px;
+  }
+
+  .disclaimer-card-content p {
+    font-size: 14px;
+  }
+
+  .disclaimer-contact {
+    padding: 25px 20px;
+    margin-top: 40px;
+  }
+
+  .disclaimer-contact p {
+    font-size: 14px;
+  }
+}
+
+/* DISCLAIMER CONTENT - UPDATED */
+
+.disclaimer-card-content > p {
+  margin-bottom: 13px;
+}
+
+.disclaimer-points {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0;
+}
+
+.disclaimer-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.disclaimer-points li > span {
+  flex-shrink: 0;
+  width: 21px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff5dc;
+  color: #c18b13;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.disclaimer-points li p {
+  color: #626b78;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.disclaimer-card-note {
+  padding: 16px 19px;
+  margin-top: 17px;
+  background: #fff9eb;
+  border-left: 3px solid #dca52d;
+  border-radius: 5px;
+  color: #626b78;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .disclaimer-points li p {
+    font-size: 14px;
+  }
+
+  .disclaimer-card-note {
+    padding: 14px;
+    font-size: 13px;
+  }
+}
+
+
 
 
