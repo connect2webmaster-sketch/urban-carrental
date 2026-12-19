@@ -9,7 +9,7 @@ function BookYourCarCTA() {
 
         {/* Booking Button */}
         <a
-          href="tel:+1XXXXXXXXXX"
+          href="tel:+18884014151"
           className="booking-cta-button"
         >
 
@@ -19,7 +19,7 @@ function BookYourCarCTA() {
 
           <div className="booking-button-text">
             <h3>BOOK YOUR CAR</h3>
-            <p>Call Now: +1 (XXX) XXX-XXXX</p>
+            <p>Call Now: +1-888-401-4151</p>
           </div>
 
           <div className="booking-arrow">

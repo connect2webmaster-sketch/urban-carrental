@@ -12,7 +12,7 @@ function ReadyToHitRoad() {
         </div>
 
         <a
-          href="tel:+10000000000"
+          href="tel:+18884014151"
           className="road-cta-button"
         >
           <span className="road-cta-phone">
@@ -21,7 +21,7 @@ function ReadyToHitRoad() {
 
           <span className="road-cta-button-text">
             <strong>BOOK YOUR CAR</strong>
-            <small>Call Now: +1 (XXX) XXX-XXXX</small>
+            <small>Call Now: +1-888-401-4151</small>
           </span>
 
           <span className="road-cta-arrow">

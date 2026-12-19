@@ -32,7 +32,7 @@ function OurFleetHero() {
           </p>
 
           <a
-            href="tel:+18668823446"
+            href="tel:+18884014151"
             className="fleet-page-book-btn"
           >
             <span className="fleet-page-phone">
@@ -41,7 +41,7 @@ function OurFleetHero() {
 
             <span className="fleet-page-btn-text">
               <strong>BOOK YOUR CAR</strong>
-              <small>Call Now: +1 (866) 882-3446</small>
+              <small>Call Now: +1-888-401-4151</small>
             </span>
 
             <span className="fleet-page-btn-arrow">

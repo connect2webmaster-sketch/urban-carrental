@@ -61,14 +61,14 @@ function WhyChooseOurFleet() {
           {/* BOOKING BUTTON */}
 
           <a
-            href="tel:+10000000000"
+            href="tel:+18884014151"
             className="why-fleet-book-btn"
           >
             <Phone className="why-fleet-phone" />
 
             <span className="why-fleet-btn-text">
               <strong>BOOK YOUR CAR</strong>
-              <small>Call Now: +1 (000) XXX-XXXX</small>
+              <small>Call Now: +1-888-401-4151</small>
             </span>
 
             <ArrowRight className="why-fleet-arrow" />

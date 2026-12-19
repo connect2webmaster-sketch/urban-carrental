@@ -35,8 +35,8 @@ function ContactDetailsSection() {
               </div>
               <div className="contact-info-content">
                 <h3>Phone</h3>
-                <a href="tel:+10000000000">
-                  +1 (000) 000-0000
+                <a href="tel:+18884014151">
+                  +1-888-401-4151
                 </a>
                 <p>Mon – Sun: 8 AM – 8 PM (EST)</p>
               </div>
@@ -48,8 +48,8 @@ function ContactDetailsSection() {
               </div>
               <div className="contact-info-content">
                 <h3>Email</h3>
-                <a href="mailto:info@urbancarrental.com">
-                  info@urbancarrental.com
+                <a href="mailto:info@urban-carrental.com">
+                  info@urban-carrental.com
                 </a>
                 <p>We reply within 24 hours</p>
               </div>
@@ -60,8 +60,8 @@ function ContactDetailsSection() {
                 <MapPin />
               </div>
               <div className="contact-info-content">
-                <h3>Our Office</h3>
-                <p>123 Travel Way, New York, NY 10001, USA</p>
+                <h3>RESERVATION EXPERTS, LLC</h3>
+                <p>131, Continental Dr, Suit 305, Newark,19713</p>
                 <p>Visit us for personalized assistance</p>
               </div>
             </div>

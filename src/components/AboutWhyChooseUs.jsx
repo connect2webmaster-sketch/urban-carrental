@@ -123,7 +123,7 @@ function AboutWhyChooseUs() {
 
             <span className="why-btn-text">
               <strong>BOOK YOUR CAR</strong>
-              <small>Call Now: +1 (000) XXX-XXXX</small>
+              <small>Call Now: +1-888-401-4151</small>
             </span>
 
             <span className="why-btn-arrow">➜</span>

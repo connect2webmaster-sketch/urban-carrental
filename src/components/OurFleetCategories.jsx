@@ -14,7 +14,7 @@ import suvCar from '../assets/suv-car.jpg'
 import sportsCar from '../assets/sports-car.jpg'
 import economyCar from '../assets/economy-car.png'
 
-const phoneNumber = '+10000000000'
+const phoneNumber = '+18884014151'
 
 const fleetCategories = [
   {
@@ -144,7 +144,7 @@ function OurFleetCategories() {
 
                       <span className="fleet-book-text">
                         <strong>BOOK YOUR CAR</strong>
-                        <small>Call Now: +1 (000) XXX-XXXX</small>
+                        <small>Call Now: +1-888-401-4151</small>
                       </span>
 
                       <ArrowRight className="fleet-book-arrow" />

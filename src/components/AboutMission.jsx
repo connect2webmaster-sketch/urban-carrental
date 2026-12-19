@@ -77,7 +77,7 @@ function AboutMission() {
           <p>Book your perfect ride with Urban CarRental today!</p>
         </div>
 
-        <a href="/#booking" className="cta-btn">
+        <a href="/contact" className="cta-btn">
           Book a Car Now <span>→</span>
         </a>
 

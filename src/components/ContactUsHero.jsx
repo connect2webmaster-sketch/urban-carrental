@@ -47,7 +47,7 @@ function ContactUsHero() {
 
           {/* Booking Button */}
           <a
-            href="tel:+1XXXXXXXXXX"
+            href="tel:+18884014151"
             className="contact-booking-button"
           >
 
@@ -57,7 +57,7 @@ function ContactUsHero() {
 
             <div className="contact-booking-text">
               <strong>BOOK YOUR CAR</strong>
-              <span>Call Now: +1 (000) 000-0000</span>
+              <span>Call Now: +1-888-401-4151</span>
             </div>
 
             <ArrowRight

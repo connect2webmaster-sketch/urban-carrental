@@ -24,14 +24,14 @@ function AboutHero() {
         </h3>
 
         <a
-          href="tel:+18668823446"
+          href="tel:+18884014151"
           className="about-hero-btn"
         >
           <span className="about-hero-phone">☎</span>
 
           <span className="about-hero-btn-text">
             <strong>BOOK YOUR CAR</strong>
-            <small>Call Now: +1 (866) 882-3446</small>
+            <small>Call Now: +1-888-401-4151</small>
           </span>
 
           <span className="about-hero-arrow">➜</span>

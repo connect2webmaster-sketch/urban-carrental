@@ -28,11 +28,11 @@ function CarsCategoriesQuote() {
 
           <p>Need help finding your perfect rental car?</p>
 
-          <a href="tel:18669823446" className="support-phone">
-            1-866-982-3446
+          <a href="tel:+18884014151" className="support-phone">
+            +1-888-401-4151
           </a>
 
-          <a href="tel:18669823446" className="support-call-button">
+          <a href="tel:+18884014151" className="support-call-button">
             Call Now <span>→</span>
           </a>
         </div>

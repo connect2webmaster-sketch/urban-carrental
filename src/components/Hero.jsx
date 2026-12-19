@@ -27,12 +27,12 @@ function Hero() {
             Exceptional journeys.
           </p>
 
-          <a href="tel:+18668823446" className="hero-book-btn">
+          <a href="tel:+18884014151" className="hero-book-btn">
             <span className="hero-phone-icon">☎</span>
 
             <span className="hero-book-text">
               <strong>BOOK YOUR CAR</strong>
-              <small>Call Now: +1 (866) 882-3446</small>
+              <small>Call Now: +1-888-401-4151</small>
             </span>
 
             <span className="hero-arrow">→</span>

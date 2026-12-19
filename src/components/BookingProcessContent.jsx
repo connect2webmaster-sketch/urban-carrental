@@ -14,7 +14,7 @@ const bookingSteps = [
       'Receive your booking confirmation and important rental details by email.'
     ],
     button: 'Call Our Team',
-    link: 'tel:+18668823446',
+    link: 'tel:+18884014151',
     icon: '☎'
   },
   {

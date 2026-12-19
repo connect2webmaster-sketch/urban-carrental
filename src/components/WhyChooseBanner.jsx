@@ -35,14 +35,14 @@ function WhyChooseBanner() {
 
           {/* Booking Button */}
           <a
-            href="tel:+18668823446"
+            href="tel:+18884014151"
             className="why-banner-btn"
           >
             <span className="why-btn-icon">☎</span>
 
             <span className="why-btn-text">
               <strong>BOOK YOUR CAR</strong>
-              <small>Call Now: +1 (866) 882-3446</small>
+              <small>Call Now: +1-888-401-4151</small>
             </span>
 
             <span className="why-btn-arrow">➜</span>

@@ -2,20 +2,20 @@ const contactDetails = [
   {
     icon: '📞',
     title: 'Call Us',
-    detail: '+1 (555) 123-4567',
+    detail: '+1-888-401-4151',
     note: 'Mon – Sun: 8AM – 10PM',
   },
   {
     icon: '✉️',
     title: 'Email Us',
-    detail: 'hello@urbancarrental.com',
+    detail: 'info@urban-carrental.com',
     note: 'We reply within 24 hours',
   },
   {
     icon: '📍',
-    title: 'Our Office',
-    detail: '123 Rental Way, New York, NY 10001',
-    note: 'United States',
+    title: 'RESERVATION EXPERTS, LLC',
+    detail: '131, Continental Dr, Suit 305',
+    note: 'Newark,19713',
   },
   {
     icon: '🕒',

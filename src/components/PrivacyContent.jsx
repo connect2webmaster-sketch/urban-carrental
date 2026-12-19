@@ -256,8 +256,8 @@ function PrivacyContent() {
             contact our customer support team.
           </p>
 
-          <a href="tel:+18668823446">
-            ☎ &nbsp; +1 (866) 882-3446
+          <a href="tel:+18884014151">
+            ☎ &nbsp; +1-888-401-4151
           </a>
         </div>
 
