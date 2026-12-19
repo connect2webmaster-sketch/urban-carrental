@@ -12084,7 +12084,22 @@ p {
     rgba(7, 26, 50, 0.25) 100%
   );
 }
+/* Disclaimer Hero Header Fix */
 
+.site-header {
+  position: relative;
+  z-index: 1000;
+}
+
+.disclaimer-hero-section {
+  position: relative;
+  isolation: isolate;
+}
+
+.disclaimer-hero-overlay {
+  z-index: 0;
+  pointer-events: none;
+}
 .disclaimer-hero-container {
   position: relative;
   z-index: 2;
