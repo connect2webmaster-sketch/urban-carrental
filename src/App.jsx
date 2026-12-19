@@ -16,35 +16,39 @@ import Disclaimer from './pages/Disclaimer'
 
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/about" element={<About />} />
-      <Route path="/our-fleet" element={<OurFleet />} />
-      <Route path="/contact-us" element={<Contact />} />
-      <Route path="/why-choose" element={<WhyChoose />} />
+    <>
+      <ScrollToTop />
 
-      {/* Legal Pages */}
-      <Route path="/privacy" element={<Privacy />} />
-      <Route path="/terms" element={<Terms />} />
-      <Route path="/refund-policy" element={<Refund />} />
-      <Route path="/booking-process" element={<BookingProcess />} />
-      <Route path="/disclaimer" element={<Disclaimer />} />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/our-fleet" element={<OurFleet />} />
+        <Route path="/contact-us" element={<Contact />} />
+        <Route path="/why-choose" element={<WhyChoose />} />
 
-      {/* 404 Page */}
-      <Route
-        path="*"
-        element={
-          <div className="not-found-page">
-            <h1>404</h1>
-            <h2>Page Not Found</h2>
-            <p>Sorry, the page you are looking for doesn't exist.</p>
-            <Link to="/" className="not-found-btn">
-              Back to Home →
-            </Link>
-          </div>
-        }
-      />
-    </Routes>
+        {/* Legal Pages */}
+        <Route path="/privacy" element={<Privacy />} />
+        <Route path="/terms" element={<Terms />} />
+        <Route path="/refund-policy" element={<Refund />} />
+        <Route path="/booking-process" element={<BookingProcess />} />
+        <Route path="/disclaimer" element={<Disclaimer />} />
+
+        {/* 404 Page */}
+        <Route
+          path="*"
+          element={
+            <div className="not-found-page">
+              <h1>404</h1>
+              <h2>Page Not Found</h2>
+              <p>Sorry, the page you are looking for doesn't exist.</p>
+              <Link to="/" className="not-found-btn">
+                Back to Home →
+              </Link>
+            </div>
+          }
+        />
+      </Routes>
+    </>
   )
 }
 
