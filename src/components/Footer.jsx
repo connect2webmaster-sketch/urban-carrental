@@ -112,8 +112,31 @@ function Footer() {
         {/* Footer Bottom */}
         <div className="footer-bottom">
 
+          {/* Company Information */}
+          <div className="footer-company-info">
+            <p>
+              urban-carrental.com is owned and operated by RESERVATION
+              EXPERTS, LLC, a limited liability company registered in
+              Kentucky, with its main office at 131 Continental Dr,
+              Suit 305, Newark,19713. We are an independent car rental
+              booking assistance and travel support platform. We are
+              not a direct car rental provider, fleet owner, or official
+              representative of any car rental company or travel brand,
+              unless expressly stated. All third-party trademarks,
+              logos, and names appearing on this website are the property
+              of their respective owners and are used solely for
+              descriptive and identification purposes. Submitting a
+              request through this website does not guarantee vehicle
+              availability, pricing, or booking confirmation. By using
+              this website, you agree to our Terms and Conditions,
+              Privacy Policy, and other applicable terms of service.
+              For assistance or business inquiries, please use the
+              contact information available on this website.
+            </p>
+          </div>
+
           {/* Copyright */}
-          <p>
+          <p className="footer-copyright">
             © {new Date().getFullYear()} Urban Car Rental.
             All Rights Reserved.
           </p>

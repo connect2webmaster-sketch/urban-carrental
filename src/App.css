@@ -12582,6 +12582,140 @@ p {
   }
 }
 
+/* Company Information */
+.footer-company-info {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 20px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.footer-company-info p {
+  margin: 0;
+  color: #cccccc;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 15px;
+  box-sizing: border-box;
+}
+
+.footer-copyright {
+  margin: 0;
+  text-align: center;
+}
+
+/* Footer Credit */
+.footer-credit {
+  margin: 0;
+  text-align: center;
+}
+
+.footer-credit a {
+  color: #E9B83F;
+  text-decoration: none;
+}
+
+.footer-credit a:hover {
+  text-decoration: underline;
+}
+
+/* Legal Links */
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.footer-legal-links a {
+  text-decoration: none;
+}
+
+.footer-legal-links a:hover {
+  color: #E9B83F;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+  .footer-company-info {
+    padding: 0 15px;
+  }
+
+  .footer-company-info p {
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: left;
+  }
+
+  .footer-bottom {
+    gap: 12px;
+  }
+
+  .footer-legal-links {
+    gap: 8px;
+    font-size: 12px;
+  }
+
+}
+
+.footer-company-info {
+  display: block !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  margin: 20px auto !important;
+  padding: 0 20px !important;
+  box-sizing: border-box !important;
+}
+
+.footer-company-info p {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  overflow-wrap: anywhere !important;
+  -webkit-line-clamp: unset !important;
+  -webkit-box-orient: unset !important;
+  margin: 0 !important;
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: center;
+  color: #cccccc;
+}
+
+.footer-bottom {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+@media (max-width: 768px) {
+  .footer-company-info p {
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: left;
+  }
+}
+
 
 
 
